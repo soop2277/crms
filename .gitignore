@@ -1,0 +1,30 @@
+# Build output
+target/
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and runtime files
+*.log
+logs/
+
+# Local configuration and secrets: never commit these
+.env
+*.env
+application-local.yml
+application-local.properties
+
+# Generated reports and exports
+exports/
+*.csv
+!src/test/resources/**/*.csv
